@@ -1,0 +1,2 @@
+R_epoch,R_delta,R_gap,perc_data,avg_acc_stop,avg_loss_stop,avg_epoch_stop,std_acc_stop,std_loss_stop,std_epoch_stop,avg_time_taken,std_time_taken,TotalTimeCallback,std_TotalTimeCallback,successful_experiments
+4,0.08,10,10%_random,0.9166944444179534,0.2341819440325101,48.666666666666664,0.0017130070615218864,0.0043096540513179625,3.3993463423951895,65.1802415450414,4.220810162241937,1.3624119609594345,0.12819050353642966,30
